@@ -1,0 +1,30 @@
+# ~/.config/starship.toml — Monokai + Claude Orange
+
+add_newline = false
+command_timeout = 1000
+
+[directory]
+truncate_to_repo = false
+truncation_length = 5
+style = "bold #DA7756"
+
+[git_branch]
+style = "#A6E22E"
+format = "[$symbol$branch]($style) "
+symbol = " "
+
+[character]
+success_symbol = "[❯](bold #DA7756)"
+error_symbol = "[❯](bold #F92672)"
+
+[line_break]
+disabled = true
+
+[nodejs]
+disabled = true
+
+[lua]
+disabled = true
+
+[git_status]
+disabled = true
