@@ -1,14 +1,241 @@
 {
   "editor.fontSize": 14,
   "editor.minimap.enabled": false,
+  "plantuml.render": "Local",
   "terminal.integrated.fontSize": 14,
+  "workbench.statusBar.feedback.visible": false,
   "terminal.integrated.cursorStyle": "underline",
-  "terminal.integrated.fontFamily": "monospace",
-
-  "workbench.colorTheme": "Claude Dark",
-  "workbench.iconTheme": "vs-seti-folder",
+  "git.autofetch": true,
+  "solidity.packageDefaultDependenciesContractsDirectory": "",
+  "solidity.packageDefaultDependenciesDirectory": "node_modules",
   "workbench.sideBar.location": "left",
+  "terminal.integrated.fontFamily": "monospace",
+  "showMusicMetrics": false,
+  "showGitMetrics": false,
+  "showWeeklyRanking": false,
+  "terminal.integrated.inheritEnv": false,
+  "leetcode.hint.configWebviewMarkdown": false,
+  "leetcode.workspaceFolder": "/Users/joetang/.leetcode",
+  "leetcode.defaultLanguage": "python",
+  "workbench.editorAssociations": {
+    "*.ipynb": "jupyter.notebook.ipynb"
+  },
+  "leetcode.hint.commentDescription": false,
+  "vyper.command": "/Users/joetang/Library/Python/3.8/bin/vyper",
+  "editor.codeLensFontFamily": "Mono",
+  "workbench.iconTheme": "vs-seti-folder",
+  "hardhat.telemetry": true,
+  "python.defaultInterpreterPath": "/Users/danieltang/Desktop/Coding/Python/venv/bin/python",
+  "solidity.telemetry": true,
+  "editor.inlineSuggest.enabled": true,
+  "launch": {
+    "configurations": []
+  },
+  "geminicodeassist.project": "sooth-demo",
+  "git.enableSmartCommit": true,
+  "claudeCode.preferredLocation": "panel",
+  "git.confirmSync": false,
+  "security.workspace.trust.untrustedFiles": "open",
+  "amp.url": "https://ampcode.com/",
+  "editor.wordBasedSuggestions": "off",
+  "amp.tab.enabled": true,
+  "amp.permissions": [
+    {
+      "tool": "Bash",
+      "matches": {
+        "cmd": "pkill -f ponder 2>/dev/null || true\nallow rm -rf .ponder\nallow ls -la"
+      },
+      "action": "allow"
+    },
+    {
+      "tool": "Bash",
+      "matches": {
+        "cmd": [
+          "*rm*-rf*",
+          "*rm*-r*--force*",
+          "*rm*--force*-r*"
+        ]
+      },
+      "action": "ask"
+    },
+    {
+      "tool": "Bash",
+      "matches": {
+        "cmd": [
+          "*find*-exec*",
+          "*find*-delete*"
+        ]
+      },
+      "action": "ask"
+    },
+    {
+      "tool": "Bash",
+      "matches": {
+        "cmd": [
+          "*git*push*--force*",
+          "*git*push*-f*"
+        ]
+      },
+      "action": "ask"
+    },
+    {
+      "tool": "Bash",
+      "matches": {
+        "cmd": [
+          "sudo*",
+          "su*",
+          "*chmod*777*",
+          "*chown*root*"
+        ]
+      },
+      "action": "ask"
+    },
+    {
+      "tool": "*",
+      "action": "allow"
+    }
+  ],
+  "github.copilot.nextEditSuggestions.enabled": false,
+  "github.copilot.enable": {
+    "*": false
+  },
+  "amp.tab.disabledLanguages": [
+    "dotenv"
+  ],
+  "editor.accessibilitySupport": "off",
+  "task.allowAutomaticTasks": "off",
+  "chat.viewSessions.orientation": "stacked",
+  "chat.tools.terminal.autoApprove": {
+    "convert": true,
+    "tmuxx": true
+  },
+  "diffEditor.renderSideBySide": false,
+  "claudeCode.selectedModel": "default",
+  "terminal.integrated.initialHint": false,
 
+  // --- Theme: Monokai + Black + Claude Orange ---
+  "workbench.colorTheme": "Claude Dark",
+  "workbench.colorCustomizations": {
+    "[Monokai]": {
+      // Backgrounds — true black
+      "editor.background": "#000000",
+      "sideBar.background": "#000000",
+      "activityBar.background": "#000000",
+      "titleBar.activeBackground": "#000000",
+      "titleBar.inactiveBackground": "#000000",
+      "statusBar.background": "#000000",
+      "statusBar.noFolderBackground": "#000000",
+      "panel.background": "#000000",
+      "terminal.background": "#000000",
+      "tab.inactiveBackground": "#000000",
+      "editorGroupHeader.tabsBackground": "#000000",
+      "sideBarSectionHeader.background": "#0a0a0a",
+      "breadcrumb.background": "#000000",
+      "input.background": "#0a0a0a",
+      "dropdown.background": "#0a0a0a",
+      "quickInput.background": "#0a0a0a",
+      "editorWidget.background": "#0a0a0a",
+      "editorHoverWidget.background": "#0a0a0a",
+      "peekViewEditor.background": "#0a0a0a",
+      "peekViewResult.background": "#0a0a0a",
+      "notifications.background": "#0a0a0a",
+
+      // Borders — subtle
+      "sideBar.border": "#1a1a1a",
+      "panel.border": "#1a1a1a",
+      "activityBar.border": "#1a1a1a",
+      "tab.border": "#000000",
+      "tab.activeBorder": "#DA7756",
+      "tab.activeBorderTop": "#00000000",
+      "tab.hoverBorder": "#DA7756",
+      "tab.unfocusedHoverBorder": "#00000000",
+      "editorGroup.border": "#1a1a1a",
+      "titleBar.border": "#1a1a1a",
+      "statusBar.border": "#1a1a1a",
+      "sideBarSectionHeader.border": "#1a1a1a",
+      "input.border": "#2a2a2a",
+      "focusBorder": "#DA7756",
+
+      // Claude orange accents
+      "activityBarBadge.background": "#DA7756",
+      "activityBarBadge.foreground": "#000000",
+      "activityBar.activeBorder": "#DA7756",
+      "activityBar.foreground": "#DA7756",
+      "activityBar.inactiveForeground": "#555555",
+      "statusBar.debuggingBackground": "#DA7756",
+      "statusBar.debuggingForeground": "#000000",
+      "progressBar.background": "#DA7756",
+      "textLink.foreground": "#DA7756",
+      "textLink.activeForeground": "#E8956E",
+      "editorCursor.foreground": "#DA7756",
+      "terminalCursor.foreground": "#DA7756",
+      "button.background": "#DA7756",
+      "button.foreground": "#000000",
+      "button.hoverBackground": "#E8956E",
+      "badge.background": "#DA7756",
+      "badge.foreground": "#000000",
+      "list.highlightForeground": "#DA7756",
+      "list.focusHighlightForeground": "#DA7756",
+      "editorLineNumber.activeForeground": "#DA7756",
+      "editor.selectionHighlightBorder": "#DA775644",
+      "minimap.selectionHighlight": "#DA775666",
+      "notificationLink.foreground": "#DA7756",
+      "pickerGroup.foreground": "#DA7756",
+      "settings.modifiedItemIndicator": "#DA7756",
+      "gitDecoration.modifiedResourceForeground": "#DA7756",
+
+      // Selection & highlights
+      "editor.selectionBackground": "#DA775630",
+      "editor.wordHighlightBackground": "#DA775620",
+      "editor.findMatchBackground": "#DA775640",
+      "editor.findMatchHighlightBackground": "#DA775625",
+      "list.activeSelectionBackground": "#DA775630",
+      "list.inactiveSelectionBackground": "#DA775618",
+      "list.hoverBackground": "#DA775612",
+      "list.focusBackground": "#DA775625",
+      "quickInputList.focusBackground": "#DA775625",
+
+      // Tab styling
+      "tab.activeForeground": "#ffffff",
+      "tab.inactiveForeground": "#666666",
+      "tab.hoverBackground": "#0f0f0f",
+
+      // Scrollbar
+      "scrollbarSlider.background": "#DA775620",
+      "scrollbarSlider.hoverBackground": "#DA775640",
+      "scrollbarSlider.activeBackground": "#DA775660",
+
+      // Git diff
+      "diffEditor.insertedTextBackground": "#DA775612",
+      "diffEditor.removedTextBackground": "#ff000012",
+
+      // Line highlight
+      "editor.lineHighlightBackground": "#0a0a0a",
+      "editor.lineHighlightBorder": "#0a0a0a",
+
+      // Terminal ANSI — Monokai palette
+      "terminal.ansiBlack": "#1a1a1a",
+      "terminal.ansiRed": "#F92672",
+      "terminal.ansiGreen": "#A6E22E",
+      "terminal.ansiYellow": "#E6DB74",
+      "terminal.ansiBlue": "#66D9EF",
+      "terminal.ansiMagenta": "#AE81FF",
+      "terminal.ansiCyan": "#66D9EF",
+      "terminal.ansiWhite": "#F8F8F2",
+      "terminal.ansiBrightBlack": "#75715E",
+      "terminal.ansiBrightRed": "#F92672",
+      "terminal.ansiBrightGreen": "#A6E22E",
+      "terminal.ansiBrightYellow": "#E6DB74",
+      "terminal.ansiBrightBlue": "#66D9EF",
+      "terminal.ansiBrightMagenta": "#AE81FF",
+      "terminal.ansiBrightCyan": "#66D9EF",
+      "terminal.ansiBrightWhite": "#F8F8F2",
+      "terminal.foreground": "#F8F8F2",
+      "terminal.selectionBackground": "#DA775640"
+    }
+  },
+
+  // --- Editor polish ---
   "editor.cursorBlinking": "smooth",
   "editor.cursorSmoothCaretAnimation": "on",
   "editor.smoothScrolling": true,
@@ -22,9 +249,8 @@
   "editor.fontFamily": "JetBrains Mono",
   "editor.fontLigatures": true,
   "editor.renderLineHighlight": "gutter",
-  "editor.wordBasedSuggestions": "off",
-  "editor.accessibilitySupport": "off",
 
+  // --- Minimal UI ---
   "breadcrumbs.enabled": false,
   "editor.glyphMargin": false,
   "window.commandCenter": true,
@@ -33,9 +259,11 @@
   "workbench.startupEditor": "none",
   "workbench.list.smoothScrolling": true,
   "terminal.integrated.smoothScrolling": true,
-  "terminal.integrated.initialHint": false,
-  "diffEditor.renderSideBySide": false,
 
+  // --- UI font ---
   "custom-ui-style.font.sansSerif": "Inter",
-  "custom-ui-style.font.monospace": "JetBrains Mono"
+  "custom-ui-style.font.monospace": "JetBrains Mono",
+  "workbench.browser.enableChatTools": true,
+  "workbench.commandPalette.showAskInChat": false,
+  "claudeCode.useTerminal": true
 }
